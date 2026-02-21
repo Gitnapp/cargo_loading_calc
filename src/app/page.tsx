@@ -205,17 +205,44 @@ export default function Home() {
                       <span className="text-sm text-gray-600">Box Used Size</span>
                       <span className="font-medium text-gray-900">{result.boxSize![0]} × {result.boxSize![1]} × {result.boxSize![2]} mm</span>
                     </div>
-                    <div className="flex justify-between items-center py-2 border-b border-gray-100">
-                      <span className="text-sm text-gray-600">Arrangement (x, y, z)</span>
-                      <span className="font-medium text-gray-900">
-                        {result.arrangement![0]} × {result.arrangement![1]} × {result.arrangement![2]}
-                      </span>
-                    </div>
-                    <div className="flex justify-between items-center py-2">
-                      <span className="text-sm text-gray-600">Item Orientation</span>
-                      <span className="font-medium text-gray-900">
-                        {result.orientation![0]} × {result.orientation![1]} × {result.orientation![2]}
-                      </span>
+
+                    <div className="pt-2">
+                      <span className="block text-sm font-semibold text-gray-700 mb-3 uppercase tracking-wider">Placement Layout (Count × Item Edge)</span>
+                      <div className="grid grid-cols-1 gap-2">
+                        <div className="flex justify-between items-center bg-gray-50 px-3 py-2 rounded-lg border border-gray-100">
+                          <span className="text-xs font-bold text-gray-500 uppercase w-16">X-Axis</span>
+                          <span className="font-mono text-sm text-gray-900 flex-1 text-center">
+                            {result.arrangement![0]}<span className="text-xs text-gray-400 mx-1">pcs</span>
+                            <span className="text-gray-300 mx-1">×</span>
+                            {result.orientation![0]}<span className="text-xs text-gray-400 mx-1">mm</span>
+                          </span>
+                          <span className="font-mono text-sm font-medium text-gray-700 w-16 text-right">
+                            {result.boxSize![0]}<span className="text-xs text-gray-400 ml-1">mm</span>
+                          </span>
+                        </div>
+                        <div className="flex justify-between items-center bg-gray-50 px-3 py-2 rounded-lg border border-gray-100">
+                          <span className="text-xs font-bold text-gray-500 uppercase w-16">Y-Axis</span>
+                          <span className="font-mono text-sm text-gray-900 flex-1 text-center">
+                            {result.arrangement![1]}<span className="text-xs text-gray-400 mx-1">pcs</span>
+                            <span className="text-gray-300 mx-1">×</span>
+                            {result.orientation![1]}<span className="text-xs text-gray-400 mx-1">mm</span>
+                          </span>
+                          <span className="font-mono text-sm font-medium text-gray-700 w-16 text-right">
+                            {result.boxSize![1]}<span className="text-xs text-gray-400 ml-1">mm</span>
+                          </span>
+                        </div>
+                        <div className="flex justify-between items-center bg-gray-50 px-3 py-2 rounded-lg border border-gray-100">
+                          <span className="text-xs font-bold text-gray-500 uppercase w-16">Z-Axis</span>
+                          <span className="font-mono text-sm text-gray-900 flex-1 text-center">
+                            {result.arrangement![2]}<span className="text-xs text-gray-400 mx-1">pcs</span>
+                            <span className="text-gray-300 mx-1">×</span>
+                            {result.orientation![2]}<span className="text-xs text-gray-400 mx-1">mm</span>
+                          </span>
+                          <span className="font-mono text-sm font-medium text-gray-700 w-16 text-right">
+                            {result.boxSize![2]}<span className="text-xs text-gray-400 ml-1">mm</span>
+                          </span>
+                        </div>
+                      </div>
                     </div>
                   </div>
                 </div>
